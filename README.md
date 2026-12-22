@@ -1,14 +1,14 @@
-# HelloID-Conn-Prov-Source-Raet-Oracle-Query
+# HelloID-Conn-Prov-Source-Youforce-Oracle-Query
 
 | :information_source: Information |
 |:---------------------------|
 | This repository contains the connector and configuration code only. The implementer is responsible to acquire the connection details such as username, password, certificate, etc. You might even need to sign a contract or agreement with the supplier before implementing this connector. Please contact the client's application manager to coordinate the connector requirements.       |
 <br />
 <p align="center">
-  <img src="https://www.tools4ever.nl/connector-logos/vismaraet-logo.png" width="500">
+  <img src="https://github.com/Tools4everBV/HelloID-Conn-Prov-Source-Youforce-Oracle-Query/blob/main/Logo.png?raw=true">
 </p>
 
-HelloID provisioning source connector for Raet On-Premises based on Oracle DB queries.
+HelloID provisioning source connector for Youforce On-Premises based on Oracle DB queries.
 Please remember This is the first version of this connector. Any feedback will be appreciated!
 
 <!-- TABLE OF CONTENTS -->
@@ -22,7 +22,7 @@ Please remember This is the first version of this connector. Any feedback will b
 * [Setup the PowerShell connector](#setup-the-powershell-connector)
 
 ## Introduction
-The interface to communicate with Beaufort On-Premises is through a set of Oracle or SQL DB queries.
+The interface to communicate with Youforce On-Premises is through a set of Oracle or SQL DB queries.
 
 For this connector we use the Oracle database and queries.
 
@@ -31,7 +31,7 @@ For this connector we use the Oracle database and queries.
 
 By using this connector you will have the ability to retrieve employee and contract data from the HR Core Pulic On-Premises (previously known as Beaufort) HR system.
 
-Connecting to Raet is done using the full Oracle DB client. 
+Connecting to Youforce is done using the full Oracle DB client. 
 Please see the following page from the Oracle Docs for more information.
 
 [Oracle Database Client Installation Guide](https://docs.oracle.com/cd/E11882_01/install.112/e47959/install.htm#NTCLI1280)
